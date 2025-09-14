@@ -1,0 +1,1 @@
+alert("👋 Selamat datang di cerita sahabat sejati kami ✨💖");

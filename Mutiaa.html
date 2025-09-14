@@ -1,0 +1,158 @@
+<!DOCTYPE html> <!-- Mendefinisikan tipe dokumen HTML5 -->
+<html lang="id"> <!-- Elemen utama halaman, dengan bahasa Indonesia -->
+
+<head>
+  <meta charset="UTF-8"> <!-- Set karakter encoding ke UTF-8 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsif untuk perangkat mobile -->
+  <title>Kisah Sahabat Sejati 👭✨</title> <!-- Judul tab browser -->
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <!-- Feather Icons -->
+  <script src="https://unpkg.com/feather-icons"></script>
+
+  <!-- CSS Eksternal -->
+  <link rel="stylesheet" href="Meong.CSS">
+
+  <!-- CSS Internal -->
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+
+    #gatau {
+      max-width: 600px;
+      margin: 30px auto;
+      background: #fdf7fb;
+      border-left: 6px solid #ff69b4;
+      padding: 20px 30px;
+      border-radius: 12px;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+      color: #333;
+    }
+
+    #gatau h2 {
+      margin-top: 0;
+      color: #4a63e7;
+      font-size: 20px;
+      border-bottom: 2px solid #ffd6e8;
+      padding-bottom: 10px;
+    }
+
+    #gatau p {
+      margin: 8px 0;
+      line-height: 1.6;
+      font-size: 15px;
+    }
+
+    /* Style tombol umum */
+    button {
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: transform 0.2s ease, background 0.3s;
+      margin: 5px;
+    }
+
+    button:active {
+      transform: scale(1.05); /* Efek membesar pas ditekan */
+    }
+
+    /* Tombol biru untuk Kirim */
+    button[type="submit"] {
+      background: #4a63e7;
+      color: white;
+    }
+
+    button[type="submit"]:hover {
+      background: #6a80f0;
+    }
+
+    /* Tombol pink untuk Kasih Bintang */
+    .bintang {
+      background: #ff69b4;
+      color: white;
+    }
+
+    .bintang:hover {
+      background: #ff85c1;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ==================== Navbar ==================== -->
+  <nav class="navbar">
+    <a href="#" class="navbar-logo">👭✨ Sahabat Sejati 🌸😊</a>
+
+    <div class="navbar-nav">
+      <a href="Home.html">🏠 Home</a>
+      <a href="Tentang Kami.html">ℹ️ Tentang Kami</a>
+      <a class="tombol" href="Layanan.html">💡 Layanan</a>
+      <a href="Kontak.html">📞 Kontak</a>
+      <a href="Raisya.html">📖 Biodata</a>
+    </div>
+  </nav>
+
+  <!-- ==================== Formulir ==================== -->
+  <div class="Formulir">
+    <h1 style="text-transform: uppercase; text-align:center;">
+      🌼👭 Sahabat Sejati 🌸😊✨
+    </h1>
+
+    <script>
+      alert("👋Selamat datang di cerita sahabat sejati kami ✨💖");
+    </script>
+
+    <form id="FormSaya">
+      <script>
+        var mew = prompt("📝 Ketik Aja", "Nama Sahabat 1 👩:");
+        document.write("<p><b>" + mew + "</b></p>");
+      </script>
+      <input type="text" id="meong" required>
+
+      <script>
+        var wita = prompt("📝 Ketik Aja", "Nama Sahabat 2 👩‍🦱:");
+        document.write("<p><b>" + wita + "</b></p>");
+      </script>
+      <input type="text" id="wow" required>
+
+      <script>
+        var siap = prompt("📌 Ketik Aja", "Terdapat dua....");
+        document.write("<p><b>" + siap + "</b></p>");
+      </script>
+      <input type="text" id="wew" required>
+
+      <script>
+        var tia = prompt("🏙️ Dari sebuah kota... ");
+        var salsha = prompt("🌟 Tempat terbaik untuk...");
+        var bila = prompt("🤗 Bersandar...");
+        var lpr = prompt("💪 Bahkan sering saling membantu...");
+        var liat = prompt("😢 Teman di bahagia, saudara di duka...");
+      </script>
+
+      <script>
+        var metsal = "😤 Bertengkar";
+        var des = prompt("🤝 Menegaskan Komitmen...");
+      </script>
+
+      <!-- Tombol submit -->
+      <button type="submit">📩 Kirim</button>
+    </form>
+  </div>
+
+  <!-- ==================== Hasil Output ==================== -->
+  <div id="gatau" style="display:none;"></div>
+
+  <!-- Tombol kasih bintang -->
+  <center><button onclick="sayHello()" class="bintang">⭐ Kasih Bintang 5</button></center>
+  
+  <!-- ==================== Script JavaScript ==================== -->
+  <script src="Div.js">
+</script>
+</body>
+</html>
